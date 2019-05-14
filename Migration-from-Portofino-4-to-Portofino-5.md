@@ -34,6 +34,7 @@
 In general, a full migration requires rewriting part of the app.
 
 ## Brainless migration steps
+* Ensure you're using at least Java 8 and Tomcat 8
 * Copy the model
 * Copy Groovy files from groovy to classes
 * if you have Liquibase changelogs, move `dbs/db-schema-changelog.xml` to `portofino-model/db/schema/liquibase.changelog.xml`
