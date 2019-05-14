@@ -1,0 +1,54 @@
+# Changes in Portofino 5
+
+## Breaking
+ * removed Stripes
+ * removed own dependency injection in favor of Spring
+ * reduced Module interface and changed Modules so that they are registered as Spring beans
+   * Modules must be Java classes, not Groovy
+ * moved `dbs/db-schema-changelog.xml` to `portofino-model/db/schema/liquibase.changelog.xml`
+ * renamed `page.xml` to `action.xml` and `<page>...</page>` to `<action>...</action>`
+ * renamed `Page` to `ActionDescriptor`
+ * renamed `PageInstance` to `ActionInstance`
+ * renamed `PageAction` to `ResourceAction`
+ * removed `@CssClass` annotation
+ * removed all `PageAction`s (now `ResourceAction`s) except crud, many-to-many and login
+ * `WEB-INF/pages` is now `WEB-INF/actions`
+ * `WEB-INF/groovy` is now `WEB-INF/classes`
+ * removed `@Button` in Groovy actions
+
+## Additions
+ * `GET /api` returns the OpenAPI (Swagger) descriptor of the whole application's API (JSON and YAML formats)
+ * Authentication with JWT (JSON Web Token)
+ * Angular UI client
+ * `@Operation` instead of `@Button` to declare REST methods to the client
+
+## What stays the same
+ * Groovy
+ * the model
+ * Liquibase (except the changelog file is moved)
+ * `configuration.xml` and permissions in `action.xml`
+ * the administrative interface, including the wizard (ported to Angular)
+ * `Security.groovy` (but moved)
+
+# Migration path from Portofino 4 (latest version)
+In general, a full migration requires rewriting part of the app.
+
+## Brainless migration steps
+* Copy the model
+* Copy Groovy files from groovy to classes
+* if you have Liquibase changelogs, move `dbs/db-schema-changelog.xml` to `portofino-model/db/schema/liquibase.changelog.xml`
+ * Copy `pages/` to `actions/`
+ * rename `page.xml` to `action.xml` and rename the page tag to action
+
+## Migrating Groovy classes
+ * replace `@Inject` with `@Autowired`
+   * might need `@Qualified`
+ * fix packages (e.g. `pageactions` -> `resourceactions`)
+ * if the class is a module, either rewrite it in Java, or arrange it so that it is compiled ahead of time to a Java class
+
+### Migrating actions
+ * Remove all references to `Resolution` and other Stripes classes
+ * Replace `@Button` with `@Operation` when appropriate
+
+### Migrating the view
+Porting JSP's to Angular is a fully manual process.
