@@ -15,20 +15,29 @@
  * `WEB-INF/pages` is now `WEB-INF/actions`
  * `WEB-INF/groovy` is now `WEB-INF/classes`
  * removed `@Button` in Groovy actions
+ * Currently it's no longer possible to edit action.groovy from the UI
+ * The UI no longer uses Bootstrap and it is instead based on Angular Material
 
 ## Additions
  * `GET /api` returns the OpenAPI (Swagger) descriptor of the whole application's API (JSON and YAML formats)
  * Authentication with JWT (JSON Web Token)
  * Angular UI client
  * `@Operation` instead of `@Button` to declare REST methods to the client
+ * Language selector out of the box
+ * Configure hidden actions from the administration UI
+ * Standalone "Upstairs" app (for the administration of a Portofino application backend)
 
 ## What stays the same
  * Groovy
  * the model
  * Liquibase (except the changelog file is moved)
  * `configuration.xml` and permissions in `action.xml`
+ * Access levels and permissions
+ * CRUD and many-to-many pages (ported to Angular)
  * the administrative interface, including the wizard (ported to Angular)
  * `Security.groovy` (but moved)
+ * Navigation and breadcrumbs
+ * Different page templates & possibility to include your own (though of course, those are Angular templates)
 
 # Migration path from Portofino 4 (latest version)
 In general, a full migration requires rewriting part of the app.
@@ -39,7 +48,7 @@ In general, a full migration requires rewriting part of the app.
 * Copy Groovy files from groovy to classes
 * if you have Liquibase changelogs, move `dbs/db-schema-changelog.xml` to `portofino-model/db/schema/liquibase.changelog.xml`
  * Copy `pages/` to `actions/`
- * rename `page.xml` to `action.xml` and rename the page tag to action
+ * rename `page.xml` to `action.xml` and rename the `page` tag to `action`
 
 ## Migrating Groovy classes
  * replace `@Inject` with `@Autowired`
