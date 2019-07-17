@@ -17,6 +17,7 @@
  * removed `@Button` in Groovy actions
  * Currently it's no longer possible to edit action.groovy from the UI
  * The UI no longer uses Bootstrap and it is instead based on Angular Material
+ * `SessionMessages` isn't used anymore because it does not work with the REST API. Instead, use `RequestMessages` which passes messages in a custom HTTP header (which the Angular UI knows about and can show to the user).
 
 ## Additions
  * `GET /api` returns the OpenAPI (Swagger) descriptor of the whole application's API (JSON and YAML formats)
@@ -37,7 +38,7 @@
  * the administrative interface, including the wizard (ported to Angular)
  * `Security.groovy` (but moved)
  * Navigation and breadcrumbs
- * Different page templates & possibility to include your own (though of course, those are Angular templates)
+ * Different page templates & possibility to include your own (although they are Angular templates, of course)
 
 # Migration path from Portofino 4 (latest version)
 In general, a full migration requires rewriting part of the app.
@@ -48,13 +49,13 @@ In general, a full migration requires rewriting part of the app.
 * Copy Groovy files from groovy to classes
 * if you have Liquibase changelogs, move `dbs/db-schema-changelog.xml` to `portofino-model/db/schema/liquibase.changelog.xml`
  * Copy `pages/` to `actions/`
- * rename `page.xml` to `action.xml` and rename the `page` tag to `action`
+ * rename `page.xml` to `action.xml` and rename the `page` tag inside it to `action`
 
 ## Migrating Groovy classes
  * replace `@Inject` with `@Autowired`
-   * might need `@Qualified`
- * fix packages (e.g. `pageactions` -> `resourceactions`)
- * if the class is a module, either rewrite it in Java, or arrange it so that it is compiled ahead of time to a Java class
+   * add `@Qualified` when more than one bean of that type is available
+ * fix renamed packages (e.g. `pageactions` -> `resourceactions`)
+ * if the class is a module, either rewrite it in Java, or arrange your build so that it compiles such class ahead of time to a Java class
 
 ### Migrating actions
  * Remove all references to `Resolution` and other Stripes classes
