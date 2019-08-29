@@ -7,9 +7,9 @@
   3.1. su Linux (Ubuntu) senza GUI:  
        `gpg-agent --daemon mvn -Dgpg.executable=gpg2 -DperformRelease=true clean package deploy`
 4. Sonatype https://oss.sonatype.org/#stagingRepositories  
-  4.1 download demo-tt e check  
-  4.2 close & release  
-5. Pubblicare la libreria portofino su NPM (se modificata):  
+  4.1. download demo-tt e check  
+  4.2. close & release  
+5. Publish the portofino library to NPM (if modified):  
   ```
      cd ui
      npm run publish-lib
@@ -21,5 +21,9 @@
      git tag -a 5.x.y -m "Version 5.x.y"
      git push origin 5.x.y
   ```
-
-8. set next snapshot: `versions:set -DnextSnapshot`  
+8. publish to SourceForge:  
+  8.1. `cd oneclick`  
+  8.2. edit local.py  
+  8.3. `./oneclick.py`  
+  8.4. copy `build/portofino-xyz.zip` to SourceForge  
+9. set next snapshot: `versions:set -DnextSnapshot`  
