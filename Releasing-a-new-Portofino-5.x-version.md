@@ -26,4 +26,6 @@
   8.2. edit local.py  
   8.3. `./oneclick.py`  
   8.4. copy `build/portofino-xyz.zip` to SourceForge  
+  8.5. Generate javadoc (command in pom.xml)  
+  8.6. zip and publish to SourceForge  
 9. set next snapshot: `versions:set -DnextSnapshot`  
