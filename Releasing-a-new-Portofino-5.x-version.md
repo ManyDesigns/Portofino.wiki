@@ -6,7 +6,7 @@
 3. `mvn -DperformRelease=true clean package deploy`  
   3.1. su Linux (Ubuntu) senza GUI:  
        `gpg-agent --daemon mvn -Dgpg.executable=gpg2 -DperformRelease=true clean package deploy`
-4. Sonatype  
+4. Sonatype https://oss.sonatype.org/#stagingRepositories  
   4.1 download demo-tt e check  
   4.2 close & release  
 5. Pubblicare la libreria portofino su NPM (se modificata):  
