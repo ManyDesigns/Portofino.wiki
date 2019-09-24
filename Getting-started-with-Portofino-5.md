@@ -22,7 +22,9 @@ First, let's [download it from SourceForge](https://sourceforge.net/projects/por
 
 We should have downloaded a file named portofino-5.0.3.zip. Note that 5.0.3 is the latest version at the time of writing, but a new version might be available now. Let's simply extract the archive to a place of our choice. It's better to avoid paths with spaces in them, if possible.
 
+This is the layout of the extracted package:
 
+![portofino-5.0.x/apache-tomcat-9.x/webapps/ROOT.war](https://raw.githubusercontent.com/wiki/ManyDesigns/Portofino/images/getting-started/package-layout.png)
 
 ## Optional: install additional JDBC drivers
 
