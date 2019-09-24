@@ -26,6 +26,8 @@ This is the layout of the extracted package:
 
 ![portofino-5.0.x/apache-tomcat-9.x/webapps/ROOT.war](https://raw.githubusercontent.com/wiki/ManyDesigns/Portofino/images/getting-started/package-layout.png)
 
+It's a basic Apachet Tomcat installation with the Portofino all-in-one webapp pre-installed and JDBC drivers for major open-source database systems available.
+
 ## Optional: install additional JDBC drivers
 
 In order to connect to certain commercial database systems such as Oracle, we need to add a JDBC driver to the `lib` directory of Tomcat.
