@@ -30,4 +30,4 @@ It's a basic Apachet Tomcat installation with the Portofino all-in-one webapp pr
 
 ## Optional: install additional JDBC drivers
 
-In order to connect to certain commercial database systems such as Oracle, we need to add a JDBC driver to the `lib` directory of Tomcat.
+In order to connect to certain commercial database systems such as Oracle, we need to add a JDBC driver to the `lib` directory of Tomcat. Each database vendor has their own drivers and licenses. If you have trouble connecting to a certain database or find that it's not supported by Portofino, please write to the [mailing list](https://groups.google.com/forum/#!forum/manydesigns-portofino).
