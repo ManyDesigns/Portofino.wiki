@@ -6,15 +6,15 @@
 3. `mvn -DperformRelease=true clean package deploy`  
   3.1. su Linux (Ubuntu) senza GUI:  
        `gpg-agent --daemon mvn -Dgpg.executable=gpg2 -DperformRelease=true clean package deploy`
-4. Sonatype https://oss.sonatype.org/#stagingRepositories  
-  4.1. download demo-tt e check  
-  4.2. close & release  
-5. Publish the portofino library to NPM (if modified):  
+4. Publish the portofino library to NPM (if modified):  
   ```
      cd ui
      npm run publish-lib
   ```
-6. Review `CHANGELOG.md`
+5. Review `CHANGELOG.md`
+6. Sonatype https://oss.sonatype.org/#stagingRepositories  
+  6.1. download demo-tt e check  
+  6.2. close & release  
 7. commit & tag:
   ```
      git commit -am "Update to version 5.x.y"
