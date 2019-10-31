@@ -1,4 +1,6 @@
-# Changes in Portofino 5
+# Changes in Portofino 5.0
+
+This list details the changes from Portofino 4.2.x to Portofino 5.0. Please refer to the [changelog](https://github.com/ManyDesigns/Portofino/blob/master/CHANGELOG.md) for the changes from Portofino 5.0.1 onwards. In general, on the 5.x development branch, there are no breaking API changes unless otherwise noted in the changelog, and we'll strive to keep those to a minimum.
 
 ## Breaking
  * removed Stripes
