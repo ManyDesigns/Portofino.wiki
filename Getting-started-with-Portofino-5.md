@@ -2,7 +2,9 @@
 
 At the end of this tutorial, we'll have a running Portofino application connected to a SQL database.
 
-This tutorial is targeted at beginners. Experienced Java developers who use an IDE and Maven might still want to follow along with this, to quickly get a glimpse of what Portofino is about, but their development setup will be quite different. We'll cover that in other tutorials.
+Note n° 1: this tutorial is targeted at beginners. Experienced Java developers who use an IDE and Maven might still want to follow along with this, to quickly get a glimpse of what Portofino is about, but their development setup will be quite different. We'll cover that in other tutorials.
+
+Note n° 2: most applications built with Portofino work by connecting to one or more relational databases. However, it's not a requirement. We can build a Portofino application with a NoSQL store or with no persistence at all, even if we'll miss out on some of its key features, in particular, the built-in persistence with Hibernate and the CRUD page. These, however, are out of the scope of this tutorial.
 
 ## Prerequisite: Java installation
 
@@ -46,4 +48,4 @@ Tomcat should start writing to the logfile `portofino-5.x.y/apache-tomcat-9.z/lo
 
 ## Next steps
 
-We'll still writing this document. In the meantime, you can continue over at [the classic download page](https://portofino.manydesigns.com/en/download) from "Point your browser" onwards. The steps are similar, even if the UI has changed.
+We're still writing this document. In the meantime, you can continue over at [the classic download page for Portofino 4](https://portofino.manydesigns.com/en/download), from "Point your browser" onwards. The steps are similar, even if the UI has changed.
