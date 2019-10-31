@@ -12,10 +12,10 @@
      npm run publish-lib
   ```
 5. Build and test oneclick:
-  5.1. cd oneclick
-  5.2. edit `local.py`
-  5.3. `./oneclick.py`
-  5.4. test app and wizard in `build/`
+   5.1. cd oneclick
+   5.2. edit `local.py`
+   5.3. `./oneclick.py`
+   5.4. test app and wizard in `build/`
 6. Review `CHANGELOG.md`
 7. Sonatype https://oss.sonatype.org/#stagingRepositories  
   7.1. download demo-tt e check  
