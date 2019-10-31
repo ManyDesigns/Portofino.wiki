@@ -11,21 +11,23 @@
      cd ui
      npm run publish-lib
   ```
-5. Review `CHANGELOG.md`
-6. Sonatype https://oss.sonatype.org/#stagingRepositories  
-  6.1. download demo-tt e check  
-  6.2. close & release  
-7. commit & tag:
+5. Build and test oneclick:
+  5.1. cd oneclick
+  5.2. edit `local.py`
+  5.3. `./oneclick.py`
+  5.4. test app and wizard in `build/`
+6. Review `CHANGELOG.md`
+7. Sonatype https://oss.sonatype.org/#stagingRepositories  
+  7.1. download demo-tt e check  
+  7.2. close & release  
+8. commit & tag:
   ```
      git commit -am "Update to version 5.x.y"
      git tag -a 5.x.y -m "Version 5.x.y"
      git push origin 5.x.y
   ```
-8. publish to SourceForge:  
-  8.1. `cd oneclick`  
-  8.2. edit local.py  
-  8.3. `./oneclick.py`  
-  8.4. copy `build/portofino-5.x.y.zip` to SourceForge  
-  8.5. Generate javadoc (command in pom.xml), zip and publish to SourceForge  
-  8.6. `mvn assembly:assembly` and publish `target/portofino-5.x.y-src.zip` to SourceForge  
-9. set next snapshot: `mvn versions:set -DnextSnapshot`  
+9. publish to SourceForge:
+  9.1. copy `oneclick/build/portofino-5.x.y.zip` to SourceForge  
+  9.2. Generate javadoc (command in pom.xml), zip and publish to SourceForge  
+  9.3. `mvn assembly:assembly` and publish `target/portofino-5.x.y-src.zip` to SourceForge  
+10. set next snapshot: `mvn versions:set -DnextSnapshot`  
