@@ -26,7 +26,7 @@
      git tag -a 5.x.y -m "Version 5.x.y"
      git push origin 5.x.y
   ```
-9. publish to SourceForge:
+9. publish to SourceForge:  
   9.1. copy `oneclick/build/portofino-5.x.y.zip` to SourceForge  
   9.2. Generate javadoc (command in pom.xml), zip and publish to SourceForge  
   9.3. `mvn assembly:assembly` and publish `target/portofino-5.x.y-src.zip` to SourceForge  
