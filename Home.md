@@ -1,5 +1,5 @@
-The official Portofino wiki is located at [tt.manydesigns.com/wiki](http://tt.manydesigns.com/wiki).
+This is the official wiki for Portofino 5. You can browse the pages on the right.
 
-To get write access to it, register on our [issue tracker](https://tt.manydesigns.com) and ask for Wiki edit privileges on our [mailing list](http://groups.google.com/group/manydesigns-portofino).
+The old wiki for Portofino 4 is located at [tt.manydesigns.com/wiki](http://tt.manydesigns.com/wiki). It contains some how-to's and tutorials that, while not 100% applicable as-is to Portofino 5, can give you a glimpse at how Portofino works and how it's designed/supposed to be used.
 
-If you know other resources about Portofino and would like to list them here, write us!
+If you know other resources about Portofino and would like to list them here, write to us!
