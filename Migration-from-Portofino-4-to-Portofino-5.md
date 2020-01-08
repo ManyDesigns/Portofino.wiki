@@ -61,6 +61,7 @@ In general, a full migration requires rewriting part of the app.
 
 ### Migrating actions
  * Remove all references to `Resolution` and other Stripes classes
+ * When necessary, reimplement Stripes handler methods as JAX-RS REST methods
  * Replace `@Button` with `@Operation` when appropriate
 
 ### Migrating the view
