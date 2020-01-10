@@ -47,6 +47,8 @@ Let's locate the file `portofino-5.x.y/apache-tomcat-9.z/bin/startup.sh` (on Lin
 
 Tomcat should start writing to the logfile `portofino-5.x.y/apache-tomcat-9.z/logs/catalina.out`. We can make sure that Tomcat has started by looking for a line containing `... INFO [main] org.apache.catalina.startup.Catalina.start Server startup in ...`; however, it should take just a few seconds to start up.
 
+Note: on Windows, the log file is saved elsewhere. Please consult the Tomcat documentation.
+
 ## Next steps
 
 We're still writing this document. In the meantime, you can continue over at [the classic download page for Portofino 4](https://portofino.manydesigns.com/en/download), from "Point your browser" onwards. The steps are similar, even if the UI has changed.
