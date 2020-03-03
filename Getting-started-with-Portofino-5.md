@@ -49,11 +49,14 @@ Tomcat should start writing to the logfile `portofino-5.x.y/apache-tomcat-9.z/lo
 
 Note: on Windows, the log file is saved elsewhere. Please consult the Tomcat documentation.
 
-## Point your browser
+## Sign in
 
 Point your browser to the following URL: http://localhost:8080/
 
 ![A detail of the Chrome browser's navigation bar with the URL http://localhost:8080/](https://portofino.manydesigns.com/en/download?viewAttachment=&id=9lw88xim4rpysxmyzrxv5ndj7)
+
+Click on the "Sign In" link in the top right corner and use "admin" both as the username and the password.
+
 
 ## Next steps
 
