@@ -57,6 +57,7 @@ Point your browser to the following URL: http://localhost:8080/
 
 Click on the "Sign In" link in the top right corner and use "admin" both as the username and the password.
 
+![The "Sign In" Link](https://raw.githubusercontent.com/wiki/ManyDesigns/Portofino/images/getting-started/sign in.png)
 
 ## Next steps
 
