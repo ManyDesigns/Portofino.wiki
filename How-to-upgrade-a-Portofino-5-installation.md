@@ -6,7 +6,7 @@
 * backup your application;
 * download the new one-click package, unzip it, launch it and wait for it to finish its startup;
 * stop Tomcat/Portofino;
-* copy over these directories to the new installation:
+* copy over these directories from your backup to the new installation:
   * `$TOMCAT_HOME/webapps/ROOT/pages`
   * `$TOMCAT_HOME/webapps/ROOT/WEB-INF/actions`
   * `$TOMCAT_HOME/webapps/ROOT/WEB-INF/classes`
