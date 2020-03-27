@@ -39,7 +39,7 @@ It's a basic Apache Tomcat installation with the Portofino all-in-one webapp pre
 
 ## Optional: install additional JDBC drivers
 
-In order to connect to certain commercial database systems such as Oracle, we need to add the corresponding JDBC driver to the `lib` directory of Tomcat. Each database vendor has their own drivers and licenses. If you have trouble connecting to a certain database or find that it's not supported by Portofino, please write to the [mailing list](https://groups.google.com/forum/#!forum/manydesigns-portofino).
+To connect to certain commercial database systems such as Oracle, we need to add the corresponding JDBC driver to the `lib` directory of Tomcat. Each database vendor has their drivers and licenses. If you have trouble connecting to a certain database or find that it's not supported by Portofino, please write to the [mailing list](https://groups.google.com/forum/#!forum/manydesigns-portofino).
 
 ## Start Tomcat
 
@@ -65,6 +65,25 @@ We'll now use the wizard to connect to a database and create some CRUD pages for
 
 ![The "run the wizard" Link in the starting page of a new Portofino application](https://raw.githubusercontent.com/wiki/ManyDesigns/Portofino/images/getting-started/wizard-link.png)
 
+Let's click on the "run the wizard" link.
+
+### Wizard step 1
+
+Enter the following information:
+
+ * connection type: leave JDBC selected
+ * a database name of your choice
+ * the JDBC driver (select from the picklist)
+ * the connection URL
+ * the connection username
+ * the connection password
+
+Click on "Next".
+
+If there is a connection error, an error message will be presented and we'll be able to correct any mistakes.
+
+If the connection is successful, Portofino will read the structure of the database and proceed with the next step.
+
 ## Next steps
 
-We're still writing this document. In the meantime, you can continue over at [the classic download page for Portofino 4](https://portofino.manydesigns.com/en/download), from "Point your browser" onwards. The steps are similar, even if the UI has changed.
+We're still writing this document. In the meantime, you can continue over at [the classic download page for Portofino 4](https://portofino.manydesigns.com/en/download), from "Wizard step 2" onwards. The steps are similar, even if the UI has changed.
