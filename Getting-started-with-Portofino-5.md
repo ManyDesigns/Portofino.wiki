@@ -59,6 +59,12 @@ Click on the "Sign In" link in the top right corner and use "admin" both as the 
 
 ![The "Sign In" Link](https://raw.githubusercontent.com/wiki/ManyDesigns/Portofino/images/getting-started/sign-in.png)
 
+## Run the Wizard
+
+We'll now use the wizard to connect to a database and create some CRUD pages for our tables.
+
+![The "run the wizard" Link in the starting page of a new Portofino application](https://raw.githubusercontent.com/wiki/ManyDesigns/Portofino/images/getting-started/wizard-link.png)
+
 ## Next steps
 
 We're still writing this document. In the meantime, you can continue over at [the classic download page for Portofino 4](https://portofino.manydesigns.com/en/download), from "Point your browser" onwards. The steps are similar, even if the UI has changed.
