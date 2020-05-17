@@ -29,7 +29,7 @@
 10. publish to SourceForge:  
   10.1. copy `oneclick/build/portofino-5.x.y.zip` to SourceForge  
   10.2. Generate javadoc (command in pom.xml), zip and publish to SourceForge  
-  10.3. `mvn assembly:assembly` and publish `target/portofino-5.x.y-src.zip` to SourceForge  
+  10.3. `mvn assembly:single`, `cd target` and publish `portofino-5.x.y-src.zip` and `portofino-5.x.y-upstairs.zip` to SourceForge  
 11. commit & tag:
   ```
      git commit -am "Update to version 5.x.y"
