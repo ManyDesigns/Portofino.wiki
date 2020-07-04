@@ -1,4 +1,4 @@
-1. Se la libreria Angular portofino (directory ui) è stata modificata dall'ultima release:  
+1. If the 'portofino' Angular library (in the ui directory) has been modified since the previous release:  
   1.1. Cambiare la versione in `ui/projects/portofino/package.json`  
   1.2. Cambiare la versione in `ui/package.json`  
   1.3. Aggiornare la versione in `portofino-war-archetype/src/main/resources/archetype-resources/src/main/frontend/package.json`
