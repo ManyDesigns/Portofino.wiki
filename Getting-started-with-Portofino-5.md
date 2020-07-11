@@ -26,11 +26,11 @@ Note that Java 8 is the minimum supported release, but it's quite old, and the l
 
 ## Install Portofino
 
-First, let's download it from SourceForge using the button below.
+First, let's download it from SourceForge using the button below:
 
 [![Download Portofino](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/portofino/files/latest/download)
 
-We should have downloaded a file named portofino-5.1.2.zip. Note that 5.1.2 is the latest version at the time of writing, but a new version might be available now. Let's simply extract the archive to a place of our choice. It's better to avoid paths with spaces in them, if possible.
+We should have downloaded a file named portofino-5.1.4.zip. Note that 5.1.4 is the latest version at the time of writing, but a new version might be available now. Let's simply extract the archive to a place of our choice. It's better to avoid paths with spaces in them, if possible, especially on Windows.
 
 This is the layout of the extracted package:
 
