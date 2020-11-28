@@ -10,8 +10,7 @@
   5.3. `docker push manydesigns/portofino-upstairs`  
   5.4. `docker tag portofino-upstairs:5.x.y manydesigns/portofino-upstairs:5.x.y` (5.x.y tag)  
   5.5. `docker push manydesigns/portofino-upstairs:5.x.y`  
-6. Sonatype https://oss.sonatype.org/#stagingRepositories  
-  6.1. download demo-tt and do a quick test (CRUD, wizard)  
+6. From Sonatype https://oss.sonatype.org/#stagingRepositories: download demo-tt and do a quick test (CRUD, wizard)  
 7. Publish the portofino library to NPM (if modified):  
   ```
      cd ui
