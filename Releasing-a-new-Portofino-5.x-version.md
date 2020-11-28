@@ -1,11 +1,8 @@
-1. If the 'portofino' Angular library (in the ui directory) has been modified since the previous release:  
-  1.1. Cambiare la versione in `ui/projects/portofino/package.json`  
-  1.2. Cambiare la versione in `ui/package.json`  
-  1.3. Aggiornare la versione in `portofino-war-archetype/src/main/resources/archetype-resources/src/main/frontend/package.json`
+1. If the 'portofino' Angular library (in the ui directory) has been modified since the previous release, update the version in `ui/projects/portofino/package.json`, `ui/package.json` and `portofino-war-archetype/src/main/resources/archetype-resources/src/main/frontend/package.json`
 2. `mvn versions:set -DnewVersion=5.x.y`
 3. Review `CHANGELOG.md`
 4. `mvn -DperformRelease=true clean package deploy`  
-  4.1. su Linux (Ubuntu) senza GUI:  
+  4.1. on Linux (Ubuntu) with no GUI:  
        `gpg-agent --daemon mvn -Dgpg.executable=gpg2 -DperformRelease=true clean package deploy`
 5. Publish the Upstairs app on Docker hub:  
   5.1. `docker login`  
