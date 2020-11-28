@@ -1,4 +1,4 @@
-1. If the 'portofino' Angular library (in the ui directory) has been modified since the previous release, update the version in `ui/projects/portofino/package.json`, `ui/package.json` and `portofino-war-archetype/src/main/resources/archetype-resources/src/main/frontend/package.json`
+1. If the 'portofino' Angular library (in the ui directory) has been modified since the previous release, update the version in `ui/projects/portofino/package.json`, `ui/package.json`, `portofino-war-archetype/src/main/resources/archetype-resources/src/main/frontend/package.json` and `demo-tt/src/main/frontend/package.json`
 2. `mvn versions:set -DnewVersion=5.x.y`
 3. Review `CHANGELOG.md`
 4. `mvn -DperformRelease=true clean package deploy`  
