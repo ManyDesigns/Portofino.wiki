@@ -29,8 +29,8 @@
 11. commit & tag:
   ```
      git commit -am "Update to version 5.x.y"
-     git tag -a 5.x.y -m "Version 5.x.y"
-     git push origin 5.x.y
+     git tag -a v5.x.y -m "Version 5.x.y"
+     git push origin v5.x.y
   ```
 12. set next snapshot: `mvn versions:set -DnextSnapshot`  
 13. commit & push
