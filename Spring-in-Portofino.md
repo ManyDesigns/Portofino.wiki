@@ -20,11 +20,19 @@ In particular, the "user context" is an optional class (Java or Groovy) named Sp
 
 ## Modules
 
-TODO
+_Modules_ are components of a Portofino application. By themselves, they don't do anything – they only enable capabilities that user code can use. Built-in modules include database persistence, the email subsystem, and Quartz scheduling.
+
+Since Portofino 5, modules are automatically discovered at startup and registered as Spring beans. They can contribute other beans to the context declaring them with the `@Bean` annotation. 
+
+Users can write their own modules if they want to build redistributable components that implement some capability – for example, support for a proprietary database system. The only limitation currently is that modules must be written in Java, or at least compiled ahead of time – they can't be Groovy classes loaded at runtime.
+
+Note that modules are activated in an order that Spring computes according to the dependencies among them.
 
 ## Injection
 
-TODO actions and modules
+In actions, modules, and Spring beans (contributed by modules or by the user-defined application context), we can have Spring inject dependencies using the standard `@Autowired` annotation. Also, these objects can have `@PostConstruct` and `@PreDestroy` lifecycle methods.
+
+Note that Portofino, not Spring, instantiates actions, and then has Spring autowire them. This mechanism does not apply to native JAX-RS resources that are not Portofino ResourceActions.
 
 ## Using XML Instead
 
