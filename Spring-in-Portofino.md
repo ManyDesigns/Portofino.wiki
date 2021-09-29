@@ -44,7 +44,25 @@ Spring in Portofino is configured using annotations. However, it's possible to u
 
 Traditionally, Portofino has always been distributed as a web application archive (WAR file) to be deployed on a servlet container or application server. However, since Portofino 5.3, we also have the option to build a self-contained service JAR that we can launch from the command line without any external component (apart from the JDK, of course).
 
-TODO
+We use Spring Boot to support such a scenario. There are no differences in features between the Spring Boot version and the WAR version, except that the Spring Boot option doesn't include the Angular UI, only the backend.
+
+However, the Spring Boot deployment option initializes Portofino with a Spring Boot specific setup, making use of Spring Boot services and conventions. Any undocumented deviation from the WAR behaviour is to be considered a bug.
+
+### The Application Directory
+
+Portofino needs a directory on the file system to run an application. In case of a WAR, this is the WEB-INF directory in the expanded WAR. With Spring Boot, the application directory is one of the following:
+* The value of the --app-dir command-line flag, if provided;
+* `src/main/resources/portofino` or `src/main/webapp/WEB-INF` if it exists, this allows to run a Portofino-Boot app in development against a project's source code;
+* The current directory, if it contains a `portofino.properties` file;
+* Otherwise, the `portofino-application` directory under the current directory.
+
+In the last case, if the `portofino-application` directory does not exist, it is created and pre-populated with an empty application.
+
+### Command-line Arguments
+
+Besides common Spring Boot options, we can use the following command-line arguments with a Portofino-Boot application:
+* --app-dir=_foo/bar_ specifies where the Portofino application is located
+* --rest-api-base-path=_/my/api_ (Portofino 5.3.1+) specifies the path where Portofino should listen for REST API calls. By default, it registers under the root (/) but this prevents other non-Portofino endpoints from being registered.
 
 ## Working With Archetypes
 
