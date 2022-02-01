@@ -15,7 +15,7 @@ mvn install
 The result of the build is:
 
 * All Portofino modules in their own directories
-* The Maven archetype to create new projects
+* The Maven archetypes to create new projects
 * The demo-tt war 
 
 ## One-click
