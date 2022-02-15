@@ -17,3 +17,13 @@ TODO
 ## Scheduling a Recurrent Task
 
 TODO
+
+## Internationalization (aka I18n aka translating strings)
+
+### Server-side
+
+TODO
+
+### Client-side with Angular
+
+TODO
