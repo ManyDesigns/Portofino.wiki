@@ -2,7 +2,11 @@ A collection of examples for solving common tasks in Portofino.
 
 ## Master/Detail Page
 
-The wizard creates those. TODO
+CRUD pages are based on a single database table. However, we can combine multiple pages to build a master/detail view. The "master" page acts as a filter for one or more "detail" pages, e.g., given a "project", you may browse the project's "work packages" as well as its "members".
+
+The wizard creates these pages automatically when it detects certain patterns in the database. However, we can also create them by hand, and we'll see how here.
+
+TODO
 
 ## Cascading Selection Providers
 
