@@ -3,7 +3,8 @@
   2.1. watch out for modules without Portofino as a parent, such as `microservices/spring-boot`. These you'll have to update manually.  
 3. Review `CHANGELOG.md`
 4. `mvn -DperformRelease=true clean package deploy`  
-  4.1. on Linux (Ubuntu) with no GUI (now probably outdated):  
+  4.1. Heads up! The build requires that Docker is installed and running.  
+  4.2. On Linux (Ubuntu) with no GUI (now probably outdated):  
        `gpg-agent --daemon mvn -Dgpg.executable=gpg2 -DperformRelease=true clean package deploy`
 5. Publish the Upstairs app on Docker hub:  
   5.1. `docker login`  
