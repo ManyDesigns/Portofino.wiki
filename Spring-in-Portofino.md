@@ -48,7 +48,7 @@ Note that modules are activated in an order that Spring computes according to th
 
 In actions, modules, and Spring beans (contributed by modules or by the user-defined application context), we can have Spring inject dependencies using the standard `@Autowired` annotation. Also, these objects can have `@PostConstruct` and `@PreDestroy` lifecycle methods, and any other hooks supported by Spring.
 
-Note that Portofino, not Spring, instantiates actions, and then has Spring autowire them. This mechanism does not apply to native JAX-RS resources that are not Portofino ResourceActions. Spring directly instantiates all other beans that are not resource-actions. This shouldn't make any practical difference apart from the fact that, comprehensibly, actions are not beans in the Spring context (they're not singletons anyway).
+Note that Portofino, not Spring, instantiates its own REST resources (known as ResourceActions), and then has Spring autowire them. This mechanism does not apply to Spring beans (including REST resources that aren't ResourceActions) – Spring will directly instantiate and manage them. This shouldn't make any practical difference apart from the fact that, comprehensibly, ResourceActions are not beans in the Spring context (they're not singletons anyway).
 
 ### Using XML Instead
 
