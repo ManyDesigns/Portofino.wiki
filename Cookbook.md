@@ -20,6 +20,8 @@ TODO
 
 ## Scheduling a Recurrent Task
 
+Portofino includes the Quartz scheduler as an optional module.
+
 TODO
 
 ## Internationalization (aka I18n aka translating strings)
