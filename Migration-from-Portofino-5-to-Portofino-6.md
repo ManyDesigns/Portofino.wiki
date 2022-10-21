@@ -8,16 +8,16 @@ In general, on the 6.x development branch, there are no breaking API changes unl
 
 ## UI
 
-* The Portofino UI project, based on Angular, is no longer part of Portofino. Portofino 6 shifts the focus of Portofino completely away from GUI building and towards building a rich, model-driven, reflective REST API for your data. You can consume that API from:
-  * A UI client that you write with your preferred technologies, or
-  * The traditional Portofino UI developed for Portofino 5, which now lives on as a separate project and is regularly tested against Portofino 6.
+The Portofino UI project, based on Angular, is no longer part of Portofino. Portofino 6 shifts the focus completely away from GUI generation, towards building a rich, model-driven, reflective REST API for your data, which is for the most part backward-compatible with Portofino 5. You can consume that API from:
+* A UI client that you write with your preferred technologies, or
+* The traditional Portofino UI developed for Portofino 5, which now lives on as a separate project and is regularly tested against Portofino 6.
 
 ## Model
 
 * In Portofino 6, the model is more generic and not limited to a description of your database. As a consequence:
-  * More of the application's configuration is saved in the model, particularly the configuration of each REST resource.
+  * More of the application's self-information is saved in the model, particularly the configuration of each REST resource.
   * The model is no longer saved as XML, instead we've designed a small, human-readable entity-relationship language specifically for representing Portofino models as text files.
-  * The model is now based on Ecore, rather than being proprietary to Portofino.
+  * The model is now based on Ecore, rather than a proprietary format. This will enable future interoperability options.
   * Portofino 6 can still load Portofino 5 models and will convert them automatically to the new format.
 
 ## CRUD
