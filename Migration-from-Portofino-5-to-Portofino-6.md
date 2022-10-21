@@ -1,6 +1,6 @@
 **Note: Portofino 6 is in development right now.** It's expected to come out sometime in 2023.
 
-Changes in Portofino 6.0
+# Changes in Portofino 6.0
 
 This list details the high-level changes from Portofino 5.3.x (the latest version in the 5.x line) to Portofino 6.0. Please refer to the [changelog](https://github.com/ManyDesigns/Portofino/blob/master/CHANGELOG.md) for a complete list of changes from Portofino 5.0.1 onwards. 
 
