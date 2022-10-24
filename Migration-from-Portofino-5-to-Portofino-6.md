@@ -20,9 +20,9 @@ In Portofino 6, the model is more generic and not limited to a description of yo
 * The model is now based on Ecore, rather than a proprietary format. This will enable future interoperability options.
 * Portofino 6 can still load Portofino 5 models and will convert them automatically to the new format.
 
-## CRUD
+## Persistence and CRUD
 
-TODO
+* Portofino 6 uses Hibernate 6 for persistence, a significant update from Hibernate 5.
 
 ## Integrations
 
