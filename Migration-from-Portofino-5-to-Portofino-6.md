@@ -14,11 +14,11 @@ The Portofino UI project, based on Angular, is no longer part of Portofino. Port
 
 ## Model
 
-* In Portofino 6, the model is more generic and not limited to a description of your database. As a consequence:
-  * More of the application's self-information is saved in the model, particularly the configuration of each REST resource.
-  * The model is no longer saved as XML, instead we've designed a small, human-readable entity-relationship language specifically for representing Portofino models as text files.
-  * The model is now based on Ecore, rather than a proprietary format. This will enable future interoperability options.
-  * Portofino 6 can still load Portofino 5 models and will convert them automatically to the new format.
+In Portofino 6, the model is more generic and not limited to a description of your database. As a consequence:
+* More of the application's self-information is saved in the model, particularly the configuration of each REST resource.
+* The model is no longer saved as XML, instead we've designed a small, human-readable entity-relationship language specifically for representing Portofino models as text files.
+* The model is now based on Ecore, rather than a proprietary format. This will enable future interoperability options.
+* Portofino 6 can still load Portofino 5 models and will convert them automatically to the new format.
 
 ## CRUD
 
