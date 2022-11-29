@@ -32,5 +32,15 @@ TODO
 
 TODO
 
-* portofino-commander
 * portofino-cli
+* portofino-commander
+
+# Migration Paths
+
+## From Portofino 5 (latest version)
+
+TODO
+
+## From Portofino 4 (latest version)
+
+First, [migrate to Portofino 5](Migration-from-Portofino-4-to-Portofino-5#migration-path-from-portofino-4-latest-version), then, return here and follow the migration instructions from Portofino 5 to Portofino 6.
