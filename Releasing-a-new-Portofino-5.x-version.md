@@ -1,4 +1,4 @@
-1. If the 'portofino' Angular library (in the ui directory) has been modified since the previous release, update the version in `ui/projects/portofino/package.json`, `ui/package.json`, `portofino-war-archetype/src/main/resources/archetype-resources/src/main/frontend/package.json` and `demo-tt/src/main/frontend/package.json`
+1. If the 'portofino' Angular library (in the ui directory) has been modified since the previous release, update the version in `ui/projects/portofino/package.json`, `ui/package.json`, `archetypes/war/src/main/resources/archetype-resources/src/main/frontend/package.json` and `demo-tt/src/main/frontend/package.json`
 2. `mvn versions:set -DnewVersion=5.x.y`  
   2.1. watch out for modules without Portofino as a parent, such as `microservices/spring-boot`. These you'll have to update manually.  
 3. Review `CHANGELOG.md`
