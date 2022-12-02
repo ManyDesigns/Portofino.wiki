@@ -23,6 +23,7 @@ In Portofino 6, the model is more generic and not limited to a description of yo
 ## Persistence and CRUD
 
 * Portofino 6 uses Hibernate 6 for persistence, a significant update from Hibernate 5.
+* It's now possible to subscribe to a CRUD resource for changes, using Server-Sent Events (SSE).
 
 ## Integrations
 
@@ -38,6 +39,8 @@ TODO
 # Migration Paths
 
 ## From Portofino 5 (latest version)
+
+Since the UI is no longer included, WAR deployments are not supported out of the box. While it's still possible to build a WAR file (with or without the UI), here we'll describe a migration path toward a self-contained JAR deployment with an embedded Tomcat, à la Spring Boot. You'll be on your own if you want to deploy a WAR file.
 
 TODO
 
