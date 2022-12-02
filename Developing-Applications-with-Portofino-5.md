@@ -81,6 +81,8 @@ After that, we'll find the project in the specified directory (i.e. a directory 
 
 TODO
 
+.gitignore
+
 ## Optional: Porting an Existing Application
 
 TODO
