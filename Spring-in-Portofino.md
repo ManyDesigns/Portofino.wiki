@@ -78,7 +78,3 @@ This is the traditional deployment option for Portofino applications with a UI. 
 - the WAR application is typically deployed using an external application server (although it's possible to build a self-contained WAR file that includes an embedded Tomcat).
 
 In particular, the context structure is the same, and dependency injection works the same way. Any undocumented deviation from the Level 1 Boot Application behavior is to be considered a bug.
-
-## Working With Maven Archetypes
-
-TODO service and war
