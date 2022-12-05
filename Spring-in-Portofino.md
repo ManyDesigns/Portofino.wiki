@@ -10,6 +10,8 @@ In the following, we'll see how we can use Portofino with Spring Boot, with incr
 
 ## Level 0 – Portofino as a Boot component library
 
+In this scenario, we write a regular Spring Boot app, and we only use selected Portofino services, e.g., persistence.
+
 TBD
 
 ## Level 1 – Portofino as a Boot-based service
