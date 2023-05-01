@@ -43,3 +43,53 @@ See https://github.com/ManyDesigns/Portofino/wiki/Spring-in-Portofino#spring-boo
 ### Docker
 
 TODO
+
+## Connecting through a JNDI DataSource
+
+When running in a container such as Tomcat, Portofino can optionally connect to one or more databases configured in the container and exposed via JNDI. In that case, the DB connection is not specific to Portofino, and can be shared across multiple applications in the same container.
+
+For a full reference please consult your container's documentation, e.g., [Tomcat's](https://tomcat.apache.org/tomcat-9.0-doc/jndi-resources-howto.html).
+
+For example, on Tomcat we may add 
+
+```
+<Resource
+    auth="Container"
+    name="myDB"
+    type="javax.sql.DataSource"
+    driverClassName="org.postgresql.Driver"
+    url="jdbc:postgresql:mydb"
+    username="manydesigns"
+    password="manydesigns"
+    validationQuery="select 1"
+/>
+```
+
+to the global `context.xml` file, and
+
+```
+<resource-ref>
+    <description>My DB</description>
+    <res-ref-name>myDB</res-ref-name>
+    <res-type>javax.sql.DataSource</res-type>
+    <res-auth>Container</res-auth>
+</resource-ref>
+```
+
+to the Portofino application's `web.xml` file.
+
+Assuming we've configured the container and application correctly, we can then set up the connection in Portofino using the wizard or writing the `database.xml` file directly like so:
+
+```
+<database databaseName="myDB">
+    <jndiConnection jndiResource="java:comp/env/myDB"/>
+    <schemas>
+        <schema schemaName="public">
+            <tables/>
+            <annotations/>
+        </schema>
+    </schemas>
+</database>
+```
+
+**Important notice** Portofino comes with a pre-configured `hibernate.properties` file to set up common properties. These include settings for the C3P0 connection pool that, unfortunately, doesn't work with JNDI. So, in case you want to connect via a JNDI datasource, you'll have to disable C3P0. To do so, please remove the C3P0-related properties from `hibernate.properties`. If your application needs to connect both to a JNDI datasource and a non-JNDI datasource where using C3P0 makes sense, you can still enable C3P0 on a per-database basis by providing a database-specific `hibernate.properties` file as shown in [demo-tt](https://github.com/ManyDesigns/Portofino/blob/master/demo-tt/src/main/webapp/WEB-INF/portofino-model/tt/hibernate.properties).
